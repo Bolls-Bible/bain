@@ -33,7 +33,7 @@ class Localization
 					#language = 'pt'
 					document.documentElement.lang = "pt"
 					if !window.translation
-						setValue('translation', 'NTJud')
+						setValue('translation', 'BEREIA')
 				when 'de'
 					#language = 'de'
 					document.documentElement.lang = "de"
@@ -64,6 +64,8 @@ class Localization
 					setDefaultTranslation 'KNCL'
 				when 'ar'
 					setDefaultTranslation 'NAV'
+				when 'cs'
+					setDefaultTranslation 'PMPCZ'
 				else
 					#language = 'eng'
 					document.documentElement.lang = "en"

@@ -131,9 +131,15 @@
     "language": "Czech Ceský",
     "translations": [
       {
+        "short_name": "PMPCZ",
+        "full_name": "Český studijní překlad Miloše Pavlíka",
+        "updated": 1795768671654
+      },
+      {
         "short_name": "CSP09",
         "full_name": "Ceský studijní preklad",
-        "updated": 1713956432231
+        "updated": 1713956432231,
+        "ablated": true
       }
     ]
   },
@@ -178,7 +184,7 @@
       {
         "short_name": "KJV",
         "full_name": "King James Version 1769 with Apocrypha and Strong's Numbers",
-        "updated": 1788688980697
+        "updated": 1795779988483
       },
       {
         "short_name": "NKJV",
@@ -188,7 +194,7 @@
       {
         "short_name": "WEB",
         "full_name": "World English Bible",
-        "updated": 1678028993719
+        "updated": 1795779988483
       },
       {
         "short_name": "RSV",
@@ -526,7 +532,7 @@
       {
         "short_name": "WLCa",
         "full_name": "Westminster Leningrad Codex (with vowels, accents and Strong's numbers)",
-        "updated": 1765136772954,
+        "updated": 1795779988483,
         "dir": "rtl"
       },
       {
@@ -697,6 +703,11 @@
         "short_name": "NTJud",
         "full_name": "Novo Testamento Judaico",
         "updated": 1591781197652
+      },
+      {
+        "short_name": "BEREIA",
+        "full_name": "Bíblia Bereia",
+        "updated": 1795773813514
       },
       {
         "short_name": "TB10",
