@@ -68,17 +68,23 @@
     "language": "Arabic العربية",
     "translations": [
       {
+        "full_name": "Arabic transliteration of Hebrew Old Testament, Aramaic New Testament",
+        "short_name": "HOTANT",
+        "updated": 1796030916931,
+        "dir": "rtl"
+      },
+      {
+        "full_name": "Smith and Van Dyke",
+        "short_name": "SVD",
+        "updated": 1796030916931,
+        "dir": "rtl"
+      },
+      {
         "full_name": "كتاب الحياة",
         "short_name": "NAV",
         "updated": 1791366628177,
         "dir": "rtl",
         "ablated": true
-      },
-      {
-        "full_name": "Smith and Van Dyke",
-        "short_name": "SVD",
-        "updated": 1671955360023,
-        "dir": "rtl"
       }
     ]
   },
