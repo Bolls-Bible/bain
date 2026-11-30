@@ -233,8 +233,8 @@ tag settings-drawer < aside
 				<a target="_blank" rel="noreferrer" href="https://docs.djangoproject.com"> "Django"
 
 			<p>
-				"v3.5.3 | "
-				<time dateTime='2026-11-27'> "27.11.2026"
+				"v3.5.4 | "
+				<time dateTime='2026-11-30'> "30.11.2026"
 
 			<p>
 				"© 2019-present Павлишинець Богуслав 🎻 Bohuslav Pavlyshynets"

@@ -27416,397 +27416,397 @@
   "SVD": [
     {
       "bookid": 1,
-      "name": "Genesis",
+      "name": "التكوين",
       "chapters": 50,
       "chronorder": 1
     },
     {
       "bookid": 2,
-      "name": "Exodus",
+      "name": "الخروج",
       "chapters": 40,
       "chronorder": 3
     },
     {
       "bookid": 3,
-      "name": "Leviticus",
+      "name": "اللاويين",
       "chapters": 27,
       "chronorder": 4
     },
     {
       "bookid": 4,
-      "name": "Numbers",
+      "name": "العدد",
       "chapters": 36,
       "chronorder": 5
     },
     {
       "bookid": 5,
-      "name": "Deuteronomy",
+      "name": "التثنية",
       "chapters": 34,
       "chronorder": 6
     },
     {
       "bookid": 6,
-      "name": "Joshua",
+      "name": "يشوع",
       "chapters": 24,
       "chronorder": 7
     },
     {
       "bookid": 7,
-      "name": "Judges",
+      "name": "القضاة",
       "chapters": 21,
       "chronorder": 8
     },
     {
       "bookid": 8,
-      "name": "Ruth",
+      "name": "راعوث",
       "chapters": 4,
       "chronorder": 9
     },
     {
       "bookid": 9,
-      "name": "1 Samuel",
+      "name": "صموئيل الأول",
       "chapters": 31,
       "chronorder": 10
     },
     {
       "bookid": 10,
-      "name": "2 Samuel",
+      "name": "صموئيل الثاني",
       "chapters": 24,
       "chronorder": 11
     },
     {
       "bookid": 11,
-      "name": "1 Kings",
+      "name": "الملوك الأول",
       "chapters": 22,
       "chronorder": 15
     },
     {
       "bookid": 12,
-      "name": "2 Kings",
+      "name": "الملوك الثاني",
       "chapters": 25,
       "chronorder": 28
     },
     {
       "bookid": 13,
-      "name": "1 Chronicles",
+      "name": "أخبار الأيام الأول",
       "chapters": 29,
       "chronorder": 12
     },
     {
       "bookid": 14,
-      "name": "2 Chronicles",
+      "name": "أخبار الأيام الثاني",
       "chapters": 36,
       "chronorder": 16
     },
     {
       "bookid": 15,
-      "name": "Ezra",
+      "name": "عزرا",
       "chapters": 10,
       "chronorder": 37
     },
     {
       "bookid": 16,
-      "name": "Nehemiah",
+      "name": "نحميا",
       "chapters": 13,
       "chronorder": 38
     },
     {
       "bookid": 17,
-      "name": "Esther",
+      "name": "أستير",
       "chapters": 10,
       "chronorder": 36
     },
     {
       "bookid": 18,
-      "name": "Job",
+      "name": "أيوب",
       "chapters": 42,
       "chronorder": 2
     },
     {
       "bookid": 19,
-      "name": "Psalms",
+      "name": "المزامير",
       "chapters": 150,
       "chronorder": 13
     },
     {
       "bookid": 20,
-      "name": "Proverbs",
+      "name": "الأمثال",
       "chapters": 31,
       "chronorder": 17
     },
     {
       "bookid": 21,
-      "name": "Ecclesiastes",
+      "name": "الجامعة",
       "chapters": 12,
       "chronorder": 18
     },
     {
       "bookid": 22,
-      "name": "Song of Songs",
+      "name": "نشيد الأنشاد",
       "chapters": 8,
       "chronorder": 14
     },
     {
       "bookid": 23,
-      "name": "Isaiah",
+      "name": "إشعياء",
       "chapters": 66,
       "chronorder": 25
     },
     {
       "bookid": 24,
-      "name": "Jeremiah",
+      "name": "إرميا",
       "chapters": 52,
       "chronorder": 29
     },
     {
       "bookid": 25,
-      "name": "Lamentations",
+      "name": "مراثي إرميا",
       "chapters": 5,
       "chronorder": 30
     },
     {
       "bookid": 26,
-      "name": "Ezekiel",
+      "name": "حزقيال",
       "chapters": 48,
       "chronorder": 32
     },
     {
       "bookid": 27,
-      "name": "Daniel",
+      "name": "دانيال",
       "chapters": 12,
       "chronorder": 33
     },
     {
       "bookid": 28,
-      "name": "Hosea",
+      "name": "هوشع",
       "chapters": 14,
       "chronorder": 23
     },
     {
       "bookid": 29,
-      "name": "Joel",
+      "name": "يوئيل",
       "chapters": 3,
       "chronorder": 20
     },
     {
       "bookid": 30,
-      "name": "Amos",
+      "name": "عاموس",
       "chapters": 9,
       "chronorder": 21
     },
     {
       "bookid": 31,
-      "name": "Obadiah",
+      "name": "عوبديا",
       "chapters": 1,
       "chronorder": 31
     },
     {
       "bookid": 32,
-      "name": "Jonah",
+      "name": "يونان",
       "chapters": 4,
       "chronorder": 19
     },
     {
       "bookid": 33,
-      "name": "Micah",
+      "name": "ميخا",
       "chapters": 7,
       "chronorder": 22
     },
     {
       "bookid": 34,
-      "name": "Nahum",
+      "name": "ناحوم",
       "chapters": 3,
       "chronorder": 24
     },
     {
       "bookid": 35,
-      "name": "Habakkuk",
+      "name": "حبقوق",
       "chapters": 3,
       "chronorder": 27
     },
     {
       "bookid": 36,
-      "name": "Zephaniah",
+      "name": "صفنيا",
       "chapters": 3,
       "chronorder": 26
     },
     {
       "bookid": 37,
-      "name": "Haggai",
+      "name": "حجي",
       "chapters": 2,
       "chronorder": 34
     },
     {
       "bookid": 38,
-      "name": "Zechariah",
+      "name": "زكريا",
       "chapters": 14,
       "chronorder": 35
     },
     {
       "bookid": 39,
-      "name": "Malachi",
+      "name": "ملاخي",
       "chapters": 4,
       "chronorder": 39
     },
     {
       "bookid": 40,
-      "name": "Matthew",
+      "name": "متى",
       "chapters": 28,
       "chronorder": 40
     },
     {
       "bookid": 41,
-      "name": "Mark",
+      "name": "مرقس",
       "chapters": 16,
       "chronorder": 58
     },
     {
       "bookid": 42,
-      "name": "Luke",
+      "name": "لوقا",
       "chapters": 24,
       "chronorder": 52
     },
     {
       "bookid": 43,
-      "name": "John",
+      "name": "يوحنا",
       "chapters": 21,
       "chronorder": 66
     },
     {
       "bookid": 44,
-      "name": "Acts",
+      "name": "أعمال الرسل",
       "chapters": 28,
       "chronorder": 54
     },
     {
       "bookid": 45,
-      "name": "Romans",
+      "name": "رومية",
       "chapters": 16,
       "chronorder": 46
     },
     {
       "bookid": 46,
-      "name": "1 Corinthians",
+      "name": "كورنثوس الأولى",
       "chapters": 16,
       "chronorder": 44
     },
     {
       "bookid": 47,
-      "name": "2 Corinthians",
+      "name": "كورنثوس الثانية",
       "chapters": 13,
       "chronorder": 45
     },
     {
       "bookid": 48,
-      "name": "Galatians",
+      "name": "غلاطية",
       "chapters": 6,
       "chronorder": 41
     },
     {
       "bookid": 49,
-      "name": "Ephesians",
+      "name": "أفسس",
       "chapters": 6,
       "chronorder": 47
     },
     {
       "bookid": 50,
-      "name": "Philippians",
+      "name": "فيلبي",
       "chapters": 4,
       "chronorder": 49
     },
     {
       "bookid": 51,
-      "name": "Colossians",
+      "name": "كولوسي",
       "chapters": 4,
       "chronorder": 50
     },
     {
       "bookid": 52,
-      "name": "1 Thessalonians",
+      "name": "تسالونيكي الأولى",
       "chapters": 5,
       "chronorder": 42
     },
     {
       "bookid": 53,
-      "name": "2 Thessalonians",
+      "name": "تسالونيكي الثانية",
       "chapters": 3,
       "chronorder": 43
     },
     {
       "bookid": 54,
-      "name": "1 Timothy",
+      "name": "تيموثاوس الأولى",
       "chapters": 6,
       "chronorder": 55
     },
     {
       "bookid": 55,
-      "name": "2 Timothy",
+      "name": "تيموثاوس الثانية",
       "chapters": 4,
       "chronorder": 59
     },
     {
       "bookid": 56,
-      "name": "Titus",
+      "name": "تيطس",
       "chapters": 3,
       "chronorder": 57
     },
     {
       "bookid": 57,
-      "name": "Philemon",
+      "name": "فليمون",
       "chapters": 1,
       "chronorder": 51
     },
     {
       "bookid": 58,
-      "name": "Hebrews",
+      "name": "العبرانيين",
       "chapters": 13,
       "chronorder": 53
     },
     {
       "bookid": 59,
-      "name": "James",
+      "name": "يعقوب",
       "chapters": 5,
       "chronorder": 48
     },
     {
       "bookid": 60,
-      "name": "1 Peter",
+      "name": "بطرس الأولى",
       "chapters": 5,
       "chronorder": 56
     },
     {
       "bookid": 61,
-      "name": "2 Peter",
+      "name": "بطرس الثانية",
       "chapters": 3,
       "chronorder": 60
     },
     {
       "bookid": 62,
-      "name": "1 John",
+      "name": "يوحنا الأولى",
       "chapters": 5,
       "chronorder": 61
     },
     {
       "bookid": 63,
-      "name": "2 John",
+      "name": "يوحنا الثانية",
       "chapters": 1,
       "chronorder": 62
     },
     {
       "bookid": 64,
-      "name": "3 John",
+      "name": "يوحنا الثالثة",
       "chapters": 1,
       "chronorder": 63
     },
     {
       "bookid": 65,
-      "name": "Jude",
+      "name": "يهوذا",
       "chapters": 1,
       "chronorder": 64
     },
     {
       "bookid": 66,
-      "name": "Revelation",
+      "name": "الرؤيا",
       "chapters": 22,
       "chronorder": 65
     }
@@ -59977,6 +59977,404 @@
       "name": "Apocalipse",
       "chronorder": 65,
       "chapters": 22
+    }
+  ],
+  "HOTANT": [
+    {
+      "bookid": 1,
+      "name": "التكوين",
+      "chapters": 50,
+      "chronorder": 1
+    },
+    {
+      "bookid": 2,
+      "name": "الخروج",
+      "chapters": 40,
+      "chronorder": 3
+    },
+    {
+      "bookid": 3,
+      "name": "اللاويين",
+      "chapters": 27,
+      "chronorder": 4
+    },
+    {
+      "bookid": 4,
+      "name": "العدد",
+      "chapters": 36,
+      "chronorder": 5
+    },
+    {
+      "bookid": 5,
+      "name": "التثنية",
+      "chapters": 34,
+      "chronorder": 6
+    },
+    {
+      "bookid": 6,
+      "name": "يشوع",
+      "chapters": 24,
+      "chronorder": 7
+    },
+    {
+      "bookid": 7,
+      "name": "القضاة",
+      "chapters": 21,
+      "chronorder": 8
+    },
+    {
+      "bookid": 8,
+      "name": "راعوث",
+      "chapters": 4,
+      "chronorder": 9
+    },
+    {
+      "bookid": 9,
+      "name": "صموئيل الأول",
+      "chapters": 31,
+      "chronorder": 10
+    },
+    {
+      "bookid": 10,
+      "name": "صموئيل الثاني",
+      "chapters": 24,
+      "chronorder": 11
+    },
+    {
+      "bookid": 11,
+      "name": "الملوك الأول",
+      "chapters": 22,
+      "chronorder": 15
+    },
+    {
+      "bookid": 12,
+      "name": "الملوك الثاني",
+      "chapters": 25,
+      "chronorder": 28
+    },
+    {
+      "bookid": 13,
+      "name": "أخبار الأيام الأول",
+      "chapters": 29,
+      "chronorder": 12
+    },
+    {
+      "bookid": 14,
+      "name": "أخبار الأيام الثاني",
+      "chapters": 36,
+      "chronorder": 16
+    },
+    {
+      "bookid": 15,
+      "name": "عزرا",
+      "chapters": 10,
+      "chronorder": 37
+    },
+    {
+      "bookid": 16,
+      "name": "نحميا",
+      "chapters": 13,
+      "chronorder": 38
+    },
+    {
+      "bookid": 17,
+      "name": "أستير",
+      "chapters": 10,
+      "chronorder": 36
+    },
+    {
+      "bookid": 18,
+      "name": "أيوب",
+      "chapters": 42,
+      "chronorder": 2
+    },
+    {
+      "bookid": 19,
+      "name": "المزامير",
+      "chapters": 150,
+      "chronorder": 13
+    },
+    {
+      "bookid": 20,
+      "name": "الأمثال",
+      "chapters": 31,
+      "chronorder": 17
+    },
+    {
+      "bookid": 21,
+      "name": "الجامعة",
+      "chapters": 12,
+      "chronorder": 18
+    },
+    {
+      "bookid": 22,
+      "name": "نشيد الأنشاد",
+      "chapters": 8,
+      "chronorder": 14
+    },
+    {
+      "bookid": 23,
+      "name": "إشعياء",
+      "chapters": 66,
+      "chronorder": 25
+    },
+    {
+      "bookid": 24,
+      "name": "إرميا",
+      "chapters": 52,
+      "chronorder": 29
+    },
+    {
+      "bookid": 25,
+      "name": "مراثي إرميا",
+      "chapters": 5,
+      "chronorder": 30
+    },
+    {
+      "bookid": 26,
+      "name": "حزقيال",
+      "chapters": 48,
+      "chronorder": 32
+    },
+    {
+      "bookid": 27,
+      "name": "دانيال",
+      "chapters": 12,
+      "chronorder": 33
+    },
+    {
+      "bookid": 28,
+      "name": "هوشع",
+      "chapters": 14,
+      "chronorder": 23
+    },
+    {
+      "bookid": 29,
+      "name": "يوئيل",
+      "chapters": 3,
+      "chronorder": 20
+    },
+    {
+      "bookid": 30,
+      "name": "عاموس",
+      "chapters": 9,
+      "chronorder": 21
+    },
+    {
+      "bookid": 31,
+      "name": "عوبديا",
+      "chapters": 1,
+      "chronorder": 31
+    },
+    {
+      "bookid": 32,
+      "name": "يونان",
+      "chapters": 4,
+      "chronorder": 19
+    },
+    {
+      "bookid": 33,
+      "name": "ميخا",
+      "chapters": 7,
+      "chronorder": 22
+    },
+    {
+      "bookid": 34,
+      "name": "ناحوم",
+      "chapters": 3,
+      "chronorder": 24
+    },
+    {
+      "bookid": 35,
+      "name": "حبقوق",
+      "chapters": 3,
+      "chronorder": 27
+    },
+    {
+      "bookid": 36,
+      "name": "صفنيا",
+      "chapters": 3,
+      "chronorder": 26
+    },
+    {
+      "bookid": 37,
+      "name": "حجي",
+      "chapters": 2,
+      "chronorder": 34
+    },
+    {
+      "bookid": 38,
+      "name": "زكريا",
+      "chapters": 14,
+      "chronorder": 35
+    },
+    {
+      "bookid": 39,
+      "name": "ملاخي",
+      "chapters": 4,
+      "chronorder": 39
+    },
+    {
+      "bookid": 40,
+      "name": "متى",
+      "chapters": 28,
+      "chronorder": 40
+    },
+    {
+      "bookid": 41,
+      "name": "مرقس",
+      "chapters": 16,
+      "chronorder": 58
+    },
+    {
+      "bookid": 42,
+      "name": "لوقا",
+      "chapters": 24,
+      "chronorder": 52
+    },
+    {
+      "bookid": 43,
+      "name": "يوحنا",
+      "chapters": 21,
+      "chronorder": 66
+    },
+    {
+      "bookid": 44,
+      "name": "أعمال الرسل",
+      "chapters": 28,
+      "chronorder": 54
+    },
+    {
+      "bookid": 45,
+      "name": "رومية",
+      "chapters": 16,
+      "chronorder": 46
+    },
+    {
+      "bookid": 46,
+      "name": "كورنثوس الأولى",
+      "chapters": 16,
+      "chronorder": 44
+    },
+    {
+      "bookid": 47,
+      "name": "كورنثوس الثانية",
+      "chapters": 13,
+      "chronorder": 45
+    },
+    {
+      "bookid": 48,
+      "name": "غلاطية",
+      "chapters": 6,
+      "chronorder": 41
+    },
+    {
+      "bookid": 49,
+      "name": "أفسس",
+      "chapters": 6,
+      "chronorder": 47
+    },
+    {
+      "bookid": 50,
+      "name": "فيلبي",
+      "chapters": 4,
+      "chronorder": 49
+    },
+    {
+      "bookid": 51,
+      "name": "كولوسي",
+      "chapters": 4,
+      "chronorder": 50
+    },
+    {
+      "bookid": 52,
+      "name": "تسالونيكي الأولى",
+      "chapters": 5,
+      "chronorder": 42
+    },
+    {
+      "bookid": 53,
+      "name": "تسالونيكي الثانية",
+      "chapters": 3,
+      "chronorder": 43
+    },
+    {
+      "bookid": 54,
+      "name": "تيموثاوس الأولى",
+      "chapters": 6,
+      "chronorder": 55
+    },
+    {
+      "bookid": 55,
+      "name": "تيموثاوس الثانية",
+      "chapters": 4,
+      "chronorder": 59
+    },
+    {
+      "bookid": 56,
+      "name": "تيطس",
+      "chapters": 3,
+      "chronorder": 57
+    },
+    {
+      "bookid": 57,
+      "name": "فليمون",
+      "chapters": 1,
+      "chronorder": 51
+    },
+    {
+      "bookid": 58,
+      "name": "العبرانيين",
+      "chapters": 13,
+      "chronorder": 53
+    },
+    {
+      "bookid": 59,
+      "name": "يعقوب",
+      "chapters": 5,
+      "chronorder": 48
+    },
+    {
+      "bookid": 60,
+      "name": "بطرس الأولى",
+      "chapters": 5,
+      "chronorder": 56
+    },
+    {
+      "bookid": 61,
+      "name": "بطرس الثانية",
+      "chapters": 3,
+      "chronorder": 60
+    },
+    {
+      "bookid": 62,
+      "name": "يوحنا الأولى",
+      "chapters": 5,
+      "chronorder": 61
+    },
+    {
+      "bookid": 63,
+      "name": "يوحنا الثانية",
+      "chapters": 1,
+      "chronorder": 62
+    },
+    {
+      "bookid": 64,
+      "name": "يوحنا الثالثة",
+      "chapters": 1,
+      "chronorder": 63
+    },
+    {
+      "bookid": 65,
+      "name": "يهوذا",
+      "chapters": 1,
+      "chronorder": 64
+    },
+    {
+      "bookid": 66,
+      "name": "الرؤيا",
+      "chapters": 22,
+      "chronorder": 65
     }
   ]
 }
