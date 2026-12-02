@@ -216,6 +216,7 @@ tag reader
 		<self[d:flex] @touchstart=slidestart @touchmove=openingdrawer @touchend=slideend @touchcancel=slideend>
 			<button.drawer-handle
 				[transform:translateX({bibleIconTransform}px)]
+				aria-controls="books-drawer"
 				@pointerenter=openBooksDrawer
 				@click=activities.toggleBooksMenu>
 				<svg src=ICONS.CARET_RIGHT [transform:rotate({180*+!!bibleIconTransform}deg)]>
@@ -231,6 +232,7 @@ tag reader
 
 			<button.drawer-handle
 				[transform:translateX({settingsIconTransform}px)]
+				aria-controls="settings-drawer"
 				@pointerenter=openSettingsDrawer
 				@click=activities.toggleSettingsMenu>
 				<svg src=ICONS.CARET_LEFT [transform:rotate({180*+!!settingsIconTransform}deg)]>
@@ -264,11 +266,11 @@ tag reader
 				@hotkey('mod+,').prevent.stop=activities.showHelp
 				@hotkey('alt+z').prevent.stop=openProfile
 			>
-				<books-drawer
+				<books-drawer id="books-drawer" inert=activities.booksDrawerOffset
 					[l:{activities.booksDrawerOffset}px bxs:{boxShadow(activities.booksDrawerOffset)} transition-duration:{drawerTransiton}]
 					@touchstart=slidestart @touchend=closedrawersend @touchcancel=closedrawersend @touchmove=closingdrawer @pointerleave=closeBooksDrawer>
 
-				<settings-drawer
+				<settings-drawer id="settings-drawer" inert=activities.settingsDrawerOffset
 					[r:{activities.settingsDrawerOffset}px bxs:{boxShadow(activities.settingsDrawerOffset)} transition-duration:{drawerTransiton}]
 					@touchstart=slidestart @touchend=closedrawersend @touchcancel=closedrawersend @touchmove=closingdrawer @pointerleave=closeSettingsDrawer>
 
@@ -371,11 +373,17 @@ tag reader
 							svg
 								o@lt-lg:0.75 @hover:1
 
-						<button[transform: translateY({activities.menuIconsTransform}%) translateX({bibleIconTransform}px)] @click=activities.toggleBooksMenu title=t.change_book>
+						<button
+							[transform: translateY({activities.menuIconsTransform}%) translateX({bibleIconTransform}px)]
+							aria-controls="books-drawer"
+							@click=activities.toggleBooksMenu title=t.change_book>
 							<svg[s:1.5rem] src=ICONS.BOOK_OPEN_TEXT aria-hidden=yes>
 						<button[transform: translateY({activities.menuIconsTransform}%) d@lg:none] @click=activities.showSearch title=t.search>
 							<svg[s:1.5rem] src=ICONS.MAGNIFYING_GLASS aria-hidden=yes>
-						<button[transform: translateY({activities.menuIconsTransform}%) translateX({settingsIconTransform}px)] @click=activities.toggleSettingsMenu title=t.settings>
+						<button
+							[transform: translateY({activities.menuIconsTransform}%) translateX({settingsIconTransform}px)]
+							aria-controls="settings-drawer"
+							@click=activities.toggleSettingsMenu title=t.settings>
 							<svg[s:1.5rem] src=ICONS.FADERS_HORIZONTAL aria-hidden=yes>
 
 

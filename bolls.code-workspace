@@ -27,6 +27,7 @@
       "colorjs",
       "createsuperuser",
       "endverse",
+      "Essenthos",
       "fixdrawers",
       "gunicorn",
       "Hnsw",

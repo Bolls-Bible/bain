@@ -146,6 +146,15 @@ tag settings-drawer < aside
 			<svg src=ICONS.ORANGE_SLICE aria-hidden=true>
 			t.change_translation
 
+		<button.settings-btn @click=reader.randomVerse>
+			<svg src=ICONS.PEPPER aria-hidden=true>
+			t.random
+
+		if window.navigator.onLine
+			<a.settings-btn href='https://essenthos.org/' target="_blank">
+				<img[size:2rem rd:23% mr:0.75rem] src='https://essenthos.org/apple-touch-icon.png' aria-hidden=true>
+				"Essenthos"
+
 		<button.option-box.checkbox-parent @click=(parallelReader.enable = !parallelReader.enabled) .checkbox-turned=parallelReader.enabled>
 			t.parallel
 			<.checkbox> <span>
@@ -176,10 +185,6 @@ tag settings-drawer < aside
 		<button.option-box.checkbox-parent @click=(settings.fixdrawers = !settings.fixdrawers) .checkbox-turned=settings.fixdrawers>
 			t.fixdrawers
 			<.checkbox> <span>
-
-		<button.settings-btn @click=reader.randomVerse>
-			<svg src=ICONS.SHUFFLE aria-hidden=true>
-			t.random
 
 		if window.navigator.onLine
 			if vault.available
@@ -233,8 +238,8 @@ tag settings-drawer < aside
 				<a target="_blank" rel="noreferrer" href="https://docs.djangoproject.com"> "Django"
 
 			<p>
-				"v3.5.4 | "
-				<time dateTime='2026-11-30'> "30.11.2026"
+				"v3.5.5 | "
+				<time dateTime='2026-12-02'> "2.12.2026"
 
 			<p>
 				"© 2019-present Павлишинець Богуслав 🎻 Bohuslav Pavlyshynets"

@@ -186,13 +186,17 @@ def export_verses_csv(connection: sqlite3.Connection, translation: str, output_p
         writer.writerow(["translation", "book", "chapter", "verse", "text"])
 
         for row in connection.execute("select book_number, chapter, verse, text from verses order by book_number, chapter, verse"):
+            text = normalize_verse_text(row["text"])
+            if not text.strip():
+                continue
+
             writer.writerow(
                 [
                     translation,
                     int(row["book_number"]),
                     int(row["chapter"]),
                     int(row["verse"]),
-                    normalize_verse_text(row["text"]),
+                    text,
                 ]
             )
 

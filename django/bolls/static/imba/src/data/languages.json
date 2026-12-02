@@ -917,6 +917,16 @@
     ]
   },
   {
+    "language": "Syriac ܣܘܪܝܝܐ",
+    "translations": [
+      {
+        "short_name": "PESHITTA",
+        "full_name": "The Syriac Peshitta (with vowels)",
+        "updated": 1796206104142
+      }
+    ]
+  },
+  {
     "language": "Swahili Kiswahili",
     "translations": [
       {
