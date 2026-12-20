@@ -102,7 +102,8 @@ class Activities
 
 		# unless the user is typing something focus the reader in order to enable arrow navigation on the text
 		unless pageSearch.on 
-			# focus()
+			# focus on #main-reader
+			document.querySelector('#main-reader')..focus!
 			window.getSelection().removeAllRanges()
 		if pageSearch.on || activeModal
 			pageSearch.on  = no

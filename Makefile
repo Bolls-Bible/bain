@@ -112,6 +112,9 @@ restart:
 	@$(MAKE) down
 	@$(MAKE) up
 
+logs:
+	$(CONTAINER_MANAGER) compose $(COMPOSE_FILE) logs -f
+
 
 # Django commands
 createsuperuser:

@@ -104,7 +104,7 @@ tag books-drawer < nav
 			reader.chapter = chapter
 			reader.fetchVerses!
 
-	<self [left@important: 0]=settings.lock_books_menu>
+	<self [left@important: 0 pos:static]=settings.lock_books_menu>
 		<header>
 			if parallelReader.enabled
 				<[d:flex mih:2.25rem]>
@@ -122,7 +122,7 @@ tag books-drawer < nav
 				if vault.available
 					<svg src=ICONS.DOWNLOAD_SIMPLE role="button" @click=activities.toggleDownloads>
 						<title> t.downloads
-			
+
 		if activities.unfold_translations_list
 			<div[h:auto max-height:100% @off:0px o@off:0 ofy:scroll @off:hidden -webkit-overflow-scrolling:touch pb:8rem @off:0 y@off:-1rem] ease>
 				if settings.favoriteTranslations.length
@@ -182,8 +182,11 @@ tag books-drawer < nav
 							<pre[d:flex jc:center] aria-hidden=true>
 								"-ˋˏ ༻⟡༺ ˎˊ-"
 
-		unless activities.booksDrawerOffset
+		if !activities.booksDrawerOffset and !settings.lock_books_menu
 			<global @click.outside.capture.stop.prevent=activities.toggleBooksMenu>
+
+	css
+		d:vflex
 
 	css
 		.btn
@@ -193,7 +196,6 @@ tag books-drawer < nav
 			text-align: center
 			font-size: 1.25rem
 			width: 100%
-			padding: .5rem 0
 			color: inherit @hover:$acc-hover
 			cursor: pointer
 

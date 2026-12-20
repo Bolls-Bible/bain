@@ -17,7 +17,7 @@ tag downloads
 						if pwa.deferredPrompt
 							<button @click.prevent=pwa.install [display: inline-flex width: auto animation: text-came 300ms ease]>
 								<img src="/static/android-chrome-512x512.png" alt="Bolls logo">
-								<p> t.install_app
+								<p> t.install
 						else
 							<p[ff:monospace fs:.75rem]> t.ugch
 			<div[d:flex flw:wrap jc:center py:2rem m:auto maw:75rem]>

@@ -1,3 +1,5 @@
+import Color from "colorjs.io"
+
 import { getValue, setValue } from '../utils'
 
 import ALL_BOOKS from '../data/translations_books.json'
@@ -9,6 +11,7 @@ import activities from './Activities'
 import user from './User'
 import vault from './Vault'
 import notifications from './Notifications'
+import customTheme from './CustomTheme'
 
 import type { Verse, Bookmark } from './types'
 
@@ -117,6 +120,28 @@ class GenericReader
 				return  "linear-gradient({highlight.color} 0px, {highlight.color} 100%)"
 			else
 				return ''
+
+	# if the contrast of highlight against background is better than contrast of default text, use it
+	def getHighlightedColor pk\number
+		let highlightColor
+		if activities.selectedVersesPKs.length && activities.selectedVersesPKs.includes(pk)
+			highlightColor = activities.highlight_color
+		else
+			let highlight = bookmarks.find(do |element| return element.verse == pk)
+			if highlight
+				highlightColor = highlight.color
+
+		if highlightColor
+			# get from the dob --bgc and --c css variables
+			const bgColor = new Color window.getComputedStyle(document.documentElement).getPropertyValue('--bgc')
+			const fgColor = window.getComputedStyle(document.documentElement).getPropertyValue('--c')
+			const fgContrast = customTheme.getContrast(new Color(fgColor), bgColor)
+			const hlContrast = customTheme.getContrast(new Color(highlightColor), bgColor)
+
+			if hlContrast > fgContrast
+				return highlightColor
+
+		return 'inherit'
 	
 	def getBookmarks
 		if !user.username
@@ -275,7 +300,7 @@ class GenericReader
 
 	def saveBookmark
 		unless user.username
-			window.location.pathname = "/signup/"
+			window.location.pathname = "/accounts/login/"
 			return
 
 		if activities.note == '<br>'

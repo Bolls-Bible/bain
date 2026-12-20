@@ -196,7 +196,7 @@ tag settings-drawer < aside
 				t.dictionary
 			<a.settings-btn href='/downloads/' target="_blank" @click=pwa.install>
 				<img[size:2rem rd:23% mr:0.75rem] src='/static/bolls.png' aria-hidden=true>
-				t.install_app
+				t.install
 		<button.settings-btn @click=activities.showHelp>
 			<svg src=ICONS.CARROT aria-hidden=true>
 			t.help
@@ -238,8 +238,8 @@ tag settings-drawer < aside
 				<a target="_blank" rel="noreferrer" href="https://docs.djangoproject.com"> "Django"
 
 			<p>
-				"v3.5.5 | "
-				<time dateTime='2026-12-02'> "2.12.2026"
+				"v3.5.6 | "
+				<time dateTime='2026-12-20'> "20.12.2026"
 
 			<p>
 				"© 2019-present Павлишинець Богуслав 🎻 Bohuslav Pavlyshynets"

@@ -69,11 +69,11 @@ class CustomTheme
 		const bgClone = #color.to('oklab')
 		bgClone.l = darkness
 		return Math.round(bgClone.contrast(fgClone, "APCA"))
-	
-	def getContrast fg, bg
+
+	def getContrast fg\Color, bg\Color
 		const fgClone = fg.to('oklab')
 		const bgClone = bg.to('oklab')
-		return Math.round(bgClone.contrast(fgClone, "APCA"))
+		return Math.abs Math.round(bgClone.contrast(fgClone, "APCA"))
 
 	@computed get contrastRateColor
 		const contrastRate = Math.abs(contrast)

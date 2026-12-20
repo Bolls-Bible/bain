@@ -174,7 +174,7 @@ tag reader
 		const abs = grade + 300
 		return "0 0 0 {interpolate(abs, 1)}px var(--acc-bgc), 0 {interpolate(abs,1)}px {interpolate(abs, 6)}px var(--acc-bgc), 0 {interpolate(abs,3)}px {interpolate(abs, 36)}px var(--acc-bgc), 0 9px {interpolate(abs, 128)}px -{interpolate(abs, 64)}px var(--acc-bgc)"
 
-	get drawerTransiton
+	get drawerTransition
 		(inClosingTouchZone || inTouchZone) ? '0' : '450ms'
 
 	def readerPadding mainReader = yes
@@ -190,12 +190,12 @@ tag reader
 		return "{(window.innerWidth - theme.maxWidth * theme.fontSize) / 2 - pageSearch.drawerOffset}px"
 
 	get bibleIconTransform
-		if (settings.fixdrawers && window.innerWidth >= 1024)
+		if settings.fixdrawers && window.innerWidth >= 1024 && !settings.lock_books_menu
 			return 300 + activities.booksDrawerOffset
 		return 0
 
 	get settingsIconTransform
-		if (settings.fixdrawers && window.innerWidth >= 1024)
+		if settings.fixdrawers && window.innerWidth >= 1024
 			return -300 - activities.settingsDrawerOffset
 		return 0
 
@@ -214,6 +214,13 @@ tag reader
 
 	def render
 		<self[d:flex] @touchstart=slidestart @touchmove=openingdrawer @touchend=slideend @touchcancel=slideend>
+			<books-drawer id="books-drawer" inert=activities.booksDrawerOffset
+				[l:{activities.booksDrawerOffset}px bxs:{boxShadow(settings.lock_books_menu ? 0 : activities.booksDrawerOffset)} transition-duration:{drawerTransition}]
+				@touchstart=slidestart
+				@touchend=closedrawersend
+				@touchcancel=closedrawersend
+				@touchmove=closingdrawer @pointerleave=closeBooksDrawer>
+
 			<button.drawer-handle
 				[transform:translateX({bibleIconTransform}px)]
 				aria-controls="books-drawer"
@@ -226,9 +233,9 @@ tag reader
 				.parallel_text=parallelReader.enabled .hide-comments=!settings.verse_commentary .parallels=parallelReader.enabled
 				[pos:{parallelReader.enabled ? 'relative' : 'static'} ff:{theme.fontFamily} fs:{theme.fontSize}px lh:{theme.lineHeight} fw:{theme.fontWeight} ta:{theme.align} fl:1]
 				>
-				<chapter id="main-reader" me=reader [padding-inline:{readerPadding!}] />
+				<chapter id="main-reader" me=reader [padding-inline:{readerPadding!}] tabIndex="-1" autofocus>
 				if parallelReader.enabled
-					<chapter id="parallel-reader" me=parallelReader [padding-inline:{readerPadding(no)}] versePrefix="p" />
+					<chapter id="parallel-reader" me=parallelReader [padding-inline:{readerPadding(no)}] versePrefix="p" >
 
 			<button.drawer-handle
 				[transform:translateX({settingsIconTransform}px)]
@@ -266,13 +273,12 @@ tag reader
 				@hotkey('mod+,').prevent.stop=activities.showHelp
 				@hotkey('alt+z').prevent.stop=openProfile
 			>
-				<books-drawer id="books-drawer" inert=activities.booksDrawerOffset
-					[l:{activities.booksDrawerOffset}px bxs:{boxShadow(activities.booksDrawerOffset)} transition-duration:{drawerTransiton}]
-					@touchstart=slidestart @touchend=closedrawersend @touchcancel=closedrawersend @touchmove=closingdrawer @pointerleave=closeBooksDrawer>
-
 				<settings-drawer id="settings-drawer" inert=activities.settingsDrawerOffset
-					[r:{activities.settingsDrawerOffset}px bxs:{boxShadow(activities.settingsDrawerOffset)} transition-duration:{drawerTransiton}]
-					@touchstart=slidestart @touchend=closedrawersend @touchcancel=closedrawersend @touchmove=closingdrawer @pointerleave=closeSettingsDrawer>
+					[r:{activities.settingsDrawerOffset}px bxs:{boxShadow(activities.settingsDrawerOffset)} transition-duration:{drawerTransition}]
+					@touchstart=slidestart
+					@touchend=closedrawersend
+					@touchcancel=closedrawersend
+					@touchmove=closingdrawer @pointerleave=closeSettingsDrawer>
 
 
 				if activities.activeModal
@@ -403,7 +409,7 @@ tag reader
 			transition-property: left
 			will-change: left
 			padding-inline: 0
-			padding-block: 0.5rem 2rem
+			padding-top: 0.5rem
 
 
 		aside

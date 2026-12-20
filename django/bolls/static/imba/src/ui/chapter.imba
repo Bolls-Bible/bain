@@ -145,9 +145,9 @@ tag chapter < section
 								# make it focus-able to get keydown working on it
 								tabIndex=0
 								@keydown.enter=me.saveBookmark
-								[background-image: {me.getHighlight(verse.pk)} scroll-margin-top: 1.625rem]
+								[background-image: {me.getHighlight(verse.pk)} color:{me.getHighlightedColor(verse.pk)} scroll-margin-top: 1.625rem]
 							>
-						
+
 						if bookmark and not me.nextVerseHasTheSameBookmark(verse_index) and (bookmark.collection || bookmark.note)
 							<note-tooltip style=superStyle bookmark=bookmark>
 								<svg src=ICONS.BOOKMARK>
