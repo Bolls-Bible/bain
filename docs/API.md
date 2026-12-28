@@ -22,7 +22,7 @@
 
 Updated at: 31 March 2026.
 
-API rate limits are per client IP. General API routes allow 16 requests per
+API rate limits are per client IP. General API routes allow 12 requests per
 second; search routes (`/search/`, `/find/`, `/v2/find/`, and
 `/dictionary-definition/`) share a limit of 8 requests per second. Each limit
 allows a burst of four excess requests, which are delayed rather than sent
