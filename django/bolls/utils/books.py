@@ -4,9 +4,11 @@ from bolls.utils.find_static_match import find_static_match
 
 from .score_search import score_search
 
-BOOKS = []
+BOOKS: dict = {}
 with open(find_static_match("data/translations_books.json")['absolute_path']) as json_file:
     BOOKS = json.load(json_file)
+
+ENGLISH_DEFAULT_TRANSLATION_BOOKS = "KJV"
 
 
 triple_shortcuts = {
@@ -185,6 +187,17 @@ def get_book_id(translation, book_slug):
     if len(suggestions) > 0:
         return suggestions[0][0]["bookid"]
 
+    # if no finding in the original translation -- try English default, some peeps just use English abbreviations
+    for b in BOOKS[ENGLISH_DEFAULT_TRANSLATION_BOOKS]:
+        if b["name"].lower() == book_slug:
+            return b["bookid"]
+        score = score_search(b["name"], book_slug)
+        if score:
+            suggestions.append((b, score))
+    suggestions.sort(key=lambda x: x[1], reverse=True)
+    if len(suggestions) > 0:
+        return suggestions[0][0]["bookid"]
+
     raise ValueError(
         f"Book '{book_slug}' not found in translation '{translation}'. "
         f"Please check the book name or use a different translation."
@@ -197,3 +210,4 @@ def get_book_id(translation, book_slug):
 # print(get_book_id("KJV", "Matthaw"))
 # print(get_book_id("ESV", "Genesis"))
 # print(get_book_id("ESV", "Acts"))
+# print(get_book_id("CUV", "Deut")) # check foreign language book slug handling

@@ -22,6 +22,13 @@
 
 Updated at: 31 March 2026.
 
+API rate limits are per client IP. General API routes allow 16 requests per
+second; search routes (`/search/`, `/find/`, `/v2/find/`, and
+`/dictionary-definition/`) share a limit of 8 requests per second. Each limit
+allows a burst of four excess requests, which are delayed rather than sent
+upstream immediately. Requests exceeding the burst or concurrent request
+limit receive HTTP 429. Clients should slow down and retry with backoff.
+
 > [!Caution]
 > I noticed that some of you use `get-text` and `get-chapter` endpoints to ~~scrape~~ fetch the whole Bible. Please do not do that! It is not what these endpoints are for, and it may cause performance issues, i.e. you'll ddos my single core 14€ server and crash it. If you want to get the whole Bible just [download the translation in JSON or ZIP format](#get-a-translation) and use and abuse it on your side however you want.
 

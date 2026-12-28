@@ -138,7 +138,7 @@ class GenericReader
 			const fgContrast = customTheme.getContrast(new Color(fgColor), bgColor)
 			const hlContrast = customTheme.getContrast(new Color(highlightColor), bgColor)
 
-			if hlContrast > fgContrast
+			if hlContrast > fgContrast or hlContrast > 64
 				return highlightColor
 
 		return 'inherit'

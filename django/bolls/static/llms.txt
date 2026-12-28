@@ -1,0 +1,14 @@
+# Bolls Bible
+
+> Bolls Bible (bolls.life) provides an online Bible reader with multiple translations and a public API for Bible text and related resources.
+
+## Main resources
+
+- [Bible reader](https://bolls.life/)
+- [API documentation](https://github.com/Bolls-Bible/bain/blob/master/docs/API.md): endpoints, available translations, and usage guidance.
+- [Available translations](https://bolls.life/static/bolls/app/views/languages.json)
+
+## API usage
+
+- Follow the rate limits and usage guidance in the API documentation.
+- To obtain a complete translation, use the download options documented there rather than repeatedly requesting individual chapters. Same applies to dictionaries.
